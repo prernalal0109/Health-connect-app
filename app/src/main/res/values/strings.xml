@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HealthConnect</string>
+    <string name="brand_tagline">Your Health Journey, Unified</string>
+    <string name="brand_subtitle">Access top doctors, verified records, and 24/7 care in one secure place.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_doctors">Doctors</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_records">Records</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_profile_menu">User Profile Menu</string>
+    <string name="cd_brand_logo">HealthConnect Logo</string>
+    <string name="helpline_number">108</string>
+</resources>

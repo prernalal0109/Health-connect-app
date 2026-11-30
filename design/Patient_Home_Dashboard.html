@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#8ac0da", "on-surface": "#121d22", "on-error-container": "#93000a", "outline": "#71787d", "surface-container": "#e4f0f7", "surface-dim": "#d0dce3", "secondary-container": "#96eef9", "background": "#f4faff", "surface-bright": "#f4faff", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "surface-tint": "#2c657d", "on-tertiary-container": "#ff9f8f", "primary-container": "#0d4f66", "secondary": "#006972", "surface-variant": "#d9e4eb", "on-primary-fixed": "#001f2a", "outline-variant": "#c0c7cd", "tertiary-fixed": "#ffdad4", "on-primary-fixed-variant": "#084d64", "surface-container-low": "#eaf5fc", "tertiary": "#671007", "on-secondary-fixed-variant": "#004f56", "on-secondary-fixed": "#001f23", "surface": "#f4faff", "secondary-fixed": "#98f0fb", "tertiary-fixed-dim": "#ffb4a7", "inverse-on-surface": "#e7f2f9", "inverse-surface": "#273237", "primary": "#003749", "on-error": "#ffffff", "on-secondary-container": "#006d77", "surface-container-high": "#deeaf1", "error": "#ba1a1a", "primary-fixed": "#bee9ff", "on-background": "#121d22", "on-tertiary-fixed-variant": "#832519", "surface-container-highest": "#d9e4eb", "on-tertiary": "#ffffff", "on-tertiary-fixed": "#400100", "on-secondary": "#ffffff", "tertiary-container": "#86281b", "on-surface-variant": "#40484c", "on-primary": "#ffffff", "inverse-primary": "#98cee9", "secondary-fixed-dim": "#7cd4df", "primary-fixed-dim": "#98cee9" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-md": "1.5rem", "gutter": "1rem", "gutter-sm": "0.75rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin-lg": "2rem", "space-md": "1rem", "margin": "1rem" }, fontFamily: { "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Manrope"], "headline-xl-mobile": ["Manrope"], "headline-lg-mobile": ["Manrope"], "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-xl": ["Manrope"], "headline-sm": ["Manrope"], "headline-lg": ["Manrope"] }, fontSize: { "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-md": ["20px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "700" }], "headline-lg-mobile": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }], "body-lg": ["16px", { lineHeight: "26px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "22px", fontWeight: "400" }], "body-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }], "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700" }], "headline-sm": ["18px", { lineHeight: "24px", fontWeight: "600" }], "headline-lg": ["30px", { lineHeight: "38px", letterSpacing: "-0.015em", fontWeight: "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(13,79,102,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="HealthConnect Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDaDjqx_LPeEMct1d4nuLnJucjm0ZqveoaHVxKOdcI6zk_EyPj9makTYPa-RIDJXKgJor9Prjkuia1wF0QJVN-_yfWBw8FxEGyQ-egLuqxmKcPuVaqyfub6zHFYz8agu-Wf6azqVpQ3Bl26mNVDZBAbIV_v0ejmNJTis5QZw8PMNnmhXjdrTcU4D4KS17cSDRkrGVG0a8dPSUgiSU_-UgIvynqh5qSb4mdooUIEU0WF"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-1.5 leading-none"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight truncate">HealthConnect</span><span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Home</span></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2.5 right-2.5 flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-error"></span></span></button><button aria-label="User Profile Menu" class="w-11 h-11 flex items-center justify-center p-0.5 rounded-full hover:ring-2 hover:ring-primary/20 transition-all" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg7Hs7Fy-RBYdo_oSM9l_v3hPD71zWe-6FpX3dRFbg-XyY3Rv1xVgRy1slbQ0BPrrRm5o-m8lQCF9LjO5Bhap8CqiDjzgQ9WlaBHeEMRp4SIxA7S47HiQx2utYDSlx0-jTL4CGTR8sUjsBQbikHfF2JMhFma8H7FqnVuUJXnf7Btu4KJ8lSStunf_492SsMk3nvpWx1JlbEbOe_afnFhnlZ4d1L-R2MjMa_PLuy05j"/></button></div></div></header><main class="flex flex-col relative w-full pt-16 pb-20 bg-surface min-h-screen"><div class="flex flex-col w-full pb-8">
+<!-- GREETING & CONTEXT HEADER -->
+<section class="px-margin pt-2 pb-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wide uppercase">ABHA • Active</span>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-secondary">verified_user</span>
+<span class="font-label-sm text-label-sm">CarePass Gold</span>
+</div>
+</div>
+<div class="flex items-baseline justify-between mt-1">
+<div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight font-bold">
+          Good Morning, Prerna!
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+<span>How are you feeling today?</span>
+<span class="inline-flex text-primary/80">✨</span>
+</p>
+</div>
+</div>
+</section>
+<!-- LOCATION & SEARCH SECTION -->
+<section class="px-margin flex flex-col gap-space-sm mt-1">
+<!-- Location bar trigger -->
+<button class="w-full flex items-center justify-between px-3.5 py-2 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors min-h-[44px]" type="button">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[20px] text-secondary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="flex items-center gap-1 min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Indiranagar, Bengaluru</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">• 560038</span>
+</div>
+</div>
+<div class="flex items-center gap-1 shrink-0 text-secondary">
+<span class="font-label-sm text-label-sm font-bold">Change</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</div>
+</button>
+<!-- Search Input Form Mock -->
+<div class="relative w-full flex items-center">
+<div class="absolute left-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</div>
+<input aria-label="Search healthcare services" class="w-full h-14 pl-12 pr-14 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-md text-body-md shadow-[0_2px_12px_rgba(13,79,102,0.06)] focus:outline-none focus:bg-surface-container-lowest focus:ring-0 transition-all" placeholder="Search doctors, hospitals, lab tests..." type="search"/>
+<button aria-label="Filter search criteria" class="absolute right-1.5 w-11 h-11 flex items-center justify-center rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</section>
+<!-- QUICK ACTIONS GRID -->
+<section class="px-margin mt-space-md">
+<div class="grid grid-cols-4 gap-2.5">
+<!-- Find a Doctor -->
+<a class="flex flex-col items-center justify-center p-2 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] transition-all min-h-[92px] group text-center" href="#">
+<div class="w-12 h-12 rounded-xl bg-secondary-container/40 flex items-center justify-center text-primary group-hover:scale-105 transition-transform mb-1.5">
+<span class="material-symbols-outlined text-[24px]">stethoscope</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight line-clamp-2">Find a<br/>Doctor</span>
+</a>
+<!-- Book Appointment -->
+<a class="flex flex-col items-center justify-center p-2 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] transition-all min-h-[92px] group text-center" href="#">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-container group-hover:scale-105 transition-transform mb-1.5">
+<span class="material-symbols-outlined text-[24px]">event_available</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight line-clamp-2">Book<br/>Slot</span>
+</a>
+<!-- Lab Tests -->
+<a class="flex flex-col items-center justify-center p-2 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] transition-all min-h-[92px] group text-center" href="#">
+<div class="w-12 h-12 rounded-xl bg-[#e7f5ed] flex items-center justify-center text-[#1b7340] group-hover:scale-105 transition-transform mb-1.5">
+<span class="material-symbols-outlined text-[24px]">science</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight line-clamp-2">Lab<br/>Tests</span>
+</a>
+<!-- Medical Records -->
+<a class="flex flex-col items-center justify-center p-2 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] transition-all min-h-[92px] group text-center" href="#">
+<div class="w-12 h-12 rounded-xl bg-[#fff4e5] flex items-center justify-center text-[#b25e00] group-hover:scale-105 transition-transform mb-1.5">
+<span class="material-symbols-outlined text-[24px]">shield_with_heart</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight line-clamp-2">Health<br/>Records</span>
+</a>
+</div>
+</section>
+<!-- UPCOMING APPOINTMENT HIGHLIGHT -->
+<section class="px-margin mt-space-lg">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">
+          Upcoming Appointment
+        </h2>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-0.5 font-semibold py-1" type="button">
+<span>See All (2)</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<!-- Appointment Card -->
+<div class="w-full bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_16px_rgba(13,79,102,0.06)] flex flex-col gap-space-sm relative overflow-hidden">
+<!-- Top meta row -->
+<div class="flex items-start justify-between gap-space-sm">
+<!-- Date Badge -->
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex flex-col items-center justify-center shrink-0 text-center shadow-sm">
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-wider uppercase">OCT</span>
+<span class="font-headline-md text-headline-md text-primary font-bold leading-none mt-0.5">24</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium text-[10px] mt-0.5">Thu</span>
+</div>
+<!-- Doctor Details -->
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#e7f5ed] text-[#1b7340] font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#1b7340]"></span>
+              Confirmed
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[14px] text-secondary">schedule</span>
+              10:30 AM
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold truncate mt-1">
+            Dr. Ananya Sharma
+          </h3>
+<p class="font-label-md text-label-md text-on-surface font-semibold truncate">
+            Senior Cardiologist
+          </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 truncate mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-outline shrink-0">domain</span>
+<span>Manipal Hospital, Bengaluru</span>
+</p>
+</div>
+</div>
+<!-- Action pill container -->
+<div class="pt-space-xs mt-1 flex items-center gap-2">
+<a class="flex-1 min-h-[44px] px-4 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-semibold flex items-center justify-center gap-1.5 shadow-sm hover:opacity-95 transition-opacity" href="#">
+<span>View Details &amp; Token</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<button aria-label="Reschedule appointment" class="min-h-[44px] w-12 rounded-xl bg-surface-container text-primary hover:bg-surface-container-high transition-colors flex items-center justify-center shrink-0" type="button">
+<span class="material-symbols-outlined text-[20px]">edit_calendar</span>
+</button>
+<button aria-label="Call clinic directly" class="min-h-[44px] w-12 rounded-xl bg-surface-container text-primary hover:bg-surface-container-high transition-colors flex items-center justify-center shrink-0" type="button">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+</div>
+</div>
+</section>
+<!-- MEDICAL SPECIALTIES (CAROUSEL) -->
+<section class="mt-space-lg">
+<div class="px-margin flex items-center justify-between mb-space-xs">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">
+          Medical Specialties
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Expert care across 35+ departments</p>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-0.5 font-semibold py-1" type="button">
+<span>View All</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<!-- Scrollable track -->
+<div class="flex overflow-x-auto no-scrollbar gap-space-sm px-margin py-1">
+<!-- Cardiology -->
+<button class="flex flex-col items-center p-3 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] min-w-[96px] shrink-0 text-center transition-all group" type="button">
+<div class="w-12 h-12 rounded-2xl bg-error-container/40 flex items-center justify-center text-error mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">cardiology</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate w-full">Cardiology</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[11px] mt-0.5">24 Docs</span>
+</button>
+<!-- Neurology -->
+<button class="flex flex-col items-center p-3 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] min-w-[96px] shrink-0 text-center transition-all group" type="button">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container/50 flex items-center justify-center text-secondary mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">neurology</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate w-full">Neurology</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[11px] mt-0.5">18 Docs</span>
+</button>
+<!-- Dermatology -->
+<button class="flex flex-col items-center p-3 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] min-w-[96px] shrink-0 text-center transition-all group" type="button">
+<div class="w-12 h-12 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">dermatology</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate w-full">Dermatology</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[11px] mt-0.5">32 Docs</span>
+</button>
+<!-- Oncology -->
+<button class="flex flex-col items-center p-3 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] min-w-[96px] shrink-0 text-center transition-all group" type="button">
+<div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">vital_signs</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate w-full">Oncology</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[11px] mt-0.5">14 Docs</span>
+</button>
+<!-- General Medicine -->
+<button class="flex flex-col items-center p-3 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] min-w-[96px] shrink-0 text-center transition-all group" type="button">
+<div class="w-12 h-12 rounded-2xl bg-surface-container flex items-center justify-center text-primary mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">clinical_notes</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate w-full">Gen Medicine</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[11px] mt-0.5">45 Docs</span>
+</button>
+<!-- Pediatrics -->
+<button class="flex flex-col items-center p-3 rounded-2xl bg-surface-container-lowest hover:bg-surface-container-low shadow-[0_2px_8px_rgba(13,79,102,0.04)] min-w-[96px] shrink-0 text-center transition-all group" type="button">
+<div class="w-12 h-12 rounded-2xl bg-[#fff4e5] flex items-center justify-center text-[#b25e00] mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">child_care</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate w-full">Pediatrics</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[11px] mt-0.5">29 Docs</span>
+</button>
+</div>
+</section>
+<!-- HEALTH TRACKER GLANCE (DELIGHT METRIC) -->
+<section class="px-margin mt-space-lg">
+<div class="w-full bg-gradient-to-r from-primary-container to-primary rounded-2xl p-space-md text-on-primary shadow-sm flex items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider font-bold">Vitals Sync • Just now</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-primary mt-0.5">Blood Pressure: 118/76</h3>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/80 flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">favorite</span>
+<span>Optimal zone • Resting pulse 72 bpm</span>
+</p>
+</div>
+<a class="px-3 py-2 rounded-xl bg-surface-container-lowest text-primary font-label-md text-label-md font-bold shadow-sm shrink-0 hover:bg-surface-container-low transition-colors" href="#">
+        Log Daily
+      </a>
+</div>
+</section>
+<!-- NEARBY HEALTHCARE CENTERS -->
+<section class="px-margin mt-space-lg">
+<div class="flex items-center justify-between mb-space-xs">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">
+          Nearby Healthcare Centers
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Verified clinics &amp; emergency care near you</p>
+</div>
+</div>
+<!-- Category Filter Chips -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 mb-space-sm" id="healthcare-filter-chips">
+<button class="filter-chip active px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold min-h-[36px] shadow-sm transition-all" data-category="all" type="button">
+        All Centers
+      </button>
+<button class="filter-chip px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium min-h-[36px] transition-all" data-category="hospitals" type="button">
+        Hospitals
+      </button>
+<button class="filter-chip px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium min-h-[36px] transition-all" data-category="labs" type="button">
+        Diagnostic Labs
+      </button>
+</div>
+<!-- Cards List -->
+<div class="flex flex-col gap-space-sm">
+<!-- Card 1: Apollo Hospital -->
+<article class="facility-card w-full bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(13,79,102,0.05)] flex flex-col gap-space-sm" data-category="hospitals">
+<div class="flex items-start gap-3">
+<!-- Hospital Thumbnail -->
+<img class="w-20 h-20 rounded-xl object-cover shrink-0 bg-surface-container" data-alt="Modern high-tech multi-specialty hospital building exterior in daytime with glass facade and clear clinical emergency signage in soft medical cyan and navy palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATVKXac0k823Ggqi3VyKX4coxKsDTJOvINnNDcCuMO1KKEb3SpMG9APn7CNdznwFFRlk2vOa57jNB3aW6ey0GMDjthcldRbLUs87PsMWjAP58DhriSq3hnnKm29lyaP82E-UegyoZ90k8iom5N63_rHsAEeG1lNVn6rOqyTxwhjUV-NJTFeoZFpIMW6Hh4d9kX9vg3ioD-yPRZ6R5L93zGpaTdKx393X5-LGjhW5G2"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-[#e7f5ed] text-[#1b7340] font-label-sm text-label-sm font-semibold">
+                24/7 Emergency
+              </span>
+<div class="flex items-center gap-1 text-[#b25e00]">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">4.8</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(1.2k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold truncate mt-1">
+              Apollo Hospital &amp; Emergency
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+              Multi-specialty • ICU &amp; Trauma Care
+            </p>
+<p class="font-body-sm text-body-sm text-secondary font-medium flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">near_me</span>
+<span>1.2 km away • HAL 2nd Stage, Indiranagar</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 pt-2 border-t border-surface-container">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_hospital</span>
+<span class="font-label-sm text-label-sm">NABH Accredited</span>
+</div>
+<div class="flex items-center gap-2">
+<a class="min-h-[44px] px-3 py-1.5 rounded-xl bg-surface-container text-primary font-label-md text-label-md font-bold flex items-center gap-1 hover:bg-surface-container-high transition-colors" href="tel:108">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>Call</span>
+</a>
+<button class="min-h-[44px] px-4 py-1.5 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-bold hover:opacity-95 transition-opacity" type="button">
+              Book Visit
+            </button>
+</div>
+</div>
+</article>
+<!-- Card 2: Dr. Lal PathLabs -->
+<article class="facility-card w-full bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(13,79,102,0.05)] flex flex-col gap-space-sm" data-category="labs">
+<div class="flex items-start gap-3">
+<img class="w-20 h-20 rounded-xl object-cover shrink-0 bg-surface-container" data-alt="Clean clinical diagnostic laboratory reception with automated testing equipment and sanitized medical counter in peaceful teal and white colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA05ICEKYT-WzEGqkGjyZdwYxrRY48avb4JUt6Pk4CveKK_nambDGxf-ugZcArJPPSLBcMNCo69zc6A3KIe24m4p8_TrChw6Eu36uBhwy2cBl7gh9XS3uTRzC2kv8Afj5n4o44eTitbdg_lxG40ZIJ3roq_1Ku8Ald_8optn1r-5KAy3HXytenaxChubmD96CfzrYs0qVhdp4Qj8qOJW1xXubt3lUduwdG3qPvGSfR2"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-secondary-container/50 text-on-secondary-container font-label-sm text-label-sm font-semibold">
+                Home Pickup Available
+              </span>
+<div class="flex items-center gap-1 text-[#b25e00]">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">4.9</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(850)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold truncate mt-1">
+              Dr. Lal PathLabs &amp; Diagnostics
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+              Pathology, Radiology &amp; Full Body Checks
+            </p>
+<p class="font-body-sm text-body-sm text-secondary font-medium flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">near_me</span>
+<span>0.8 km away • 100 Feet Road, Indiranagar</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 pt-2 border-t border-surface-container">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span class="font-label-sm text-label-sm">NABL Certified • Reports in 6 hrs</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="min-h-[44px] px-4 py-1.5 rounded-xl bg-secondary text-on-secondary font-label-md text-label-md font-bold hover:opacity-95 transition-opacity" type="button">
+              Order Test
+            </button>
+</div>
+</div>
+</article>
+<!-- Card 3: Fortis Medical Center -->
+<article class="facility-card w-full bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(13,79,102,0.05)] flex flex-col gap-space-sm" data-category="hospitals">
+<div class="flex items-start gap-3">
+<img class="w-20 h-20 rounded-xl object-cover shrink-0 bg-surface-container" data-alt="Modern clinical medical center and surgical specialty clinic interior with welcoming patient lounge and professional medical desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACRhDOVZhHXiNR65TOD4e6ZPW9CRzrarrFXhcZgl1-06bHW76vV-zcdxZWsjMW4L9TOmW_3v3lFDnVT0Y9NI7LLGyoRYYbyRm-12q1rvc2SHGaQxgKahobvSTKjq6hB2tiVBH47ii8GErg2L-DgQFc7i-u4debq-IC-L5_ykLS1aLQ4AFoqq7Pm7v0obSo1kBpp6vLBtC2wy09gxWFNR0oKr4_Xo7racz_pEcgw4ds"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">
+                Specialty Clinic
+              </span>
+<div class="flex items-center gap-1 text-[#b25e00]">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">4.7</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(620)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold truncate mt-1">
+              Fortis Medical Center
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+              Cardiology, Orthopedics &amp; Day Surgery
+            </p>
+<p class="font-body-sm text-body-sm text-secondary font-medium flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">near_me</span>
+<span>2.5 km away • Old Airport Road</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 pt-2 border-t border-surface-container">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">car_tag</span>
+<span class="font-label-sm text-label-sm">Free Valet Parking Available</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="min-h-[44px] px-4 py-1.5 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-bold hover:opacity-95 transition-opacity" type="button">
+              Book Visit
+            </button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- QUICK CARE HELPLINE FLOATING CHIP BANNER -->
+<section class="px-margin mt-space-lg">
+<div class="p-space-md rounded-2xl bg-error-container/30 flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-error shrink-0">
+<span class="material-symbols-outlined text-[22px]">emergency</span>
+</div>
+<div>
+<span class="font-label-md text-label-md font-bold text-on-surface">Need Immediate Triage?</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Speak to a registered emergency paramedic</p>
+</div>
+</div>
+<a class="px-3.5 py-2 rounded-xl bg-error text-on-error font-label-md text-label-md font-bold shrink-0 shadow-sm flex items-center gap-1 hover:opacity-95 transition-opacity" href="tel:108">
+<span class="material-symbols-outlined text-[16px]">phone_in_talk</span>
+<span>108</span>
+</a>
+</div>
+</section>
+</div>
+<script>
+  (function initDashboardInteractions() {
+    const filterChips = document.querySelectorAll('#healthcare-filter-chips .filter-chip');
+    const facilityCards = document.querySelectorAll('.facility-card');
+
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        // Toggle chip active styles
+        filterChips.forEach(c => {
+          c.classList.remove('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant', 'font-medium');
+        });
+
+        chip.classList.add('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant', 'font-medium');
+
+        const category = chip.getAttribute('data-category');
+
+        facilityCards.forEach(card => {
+          if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(13,79,102,0.06)]" data-active-classes="text-primary font-bold"><div class="h-16 px-gutter-sm flex items-center justify-around"><a aria-current="page" class="flex flex-col items-center justify-center w-16 h-12 rounded-xl transition-colors text-primary font-bold" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center w-16 h-12 rounded-xl text-on-surface-variant hover:text-on-surface transition-colors" data-path="doctors" href="#"><span class="material-symbols-outlined text-[22px]">stethoscope</span><span class="font-label-sm text-label-sm mt-0.5">Doctors</span></a><a class="flex flex-col items-center justify-center w-16 h-12 rounded-xl text-on-surface-variant hover:text-on-surface transition-colors" data-path="appointments" href="#"><span class="material-symbols-outlined text-[22px]">calendar_month</span><span class="font-label-sm text-label-sm mt-0.5">Appointments</span></a><a class="flex flex-col items-center justify-center w-16 h-12 rounded-xl text-on-surface-variant hover:text-on-surface transition-colors" data-path="records" href="#"><span class="material-symbols-outlined text-[22px]">folder_shared</span><span class="font-label-sm text-label-sm mt-0.5">Records</span></a><a class="flex flex-col items-center justify-center w-16 h-12 rounded-xl text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav></body></html>
